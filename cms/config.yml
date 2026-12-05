@@ -1,0 +1,294 @@
+backend:
+  name: github
+  repo: suphuocnhut/suphuocnhut.github.io
+  branch: phase-2-phap-hoc
+media_folder: assets/uploads
+public_folder: /assets/uploads
+collections:
+- name: bai-giang-phap
+  label: Bài Giảng Pháp
+  folder: _articles/phap-hoc/bai-giang-phap
+  create: true
+  slug: '{{slug}}'
+  fields:
+  - label: Tiêu đề
+    name: title
+    widget: string
+  - label: Chuyên mục
+    name: section
+    widget: hidden
+    default: phap-hoc/bai-giang-phap
+  - label: Năm
+    name: year
+    widget: number
+    value_type: int
+    required: false
+  - label: Chủ đề
+    name: topics
+    widget: list
+    required: false
+  - label: Trích đoạn
+    name: description
+    widget: text
+    required: false
+  - label: Ảnh bìa
+    name: cover
+    widget: image
+    required: false
+  - label: Mô tả ảnh bìa
+    name: cover_alt
+    widget: string
+    required: false
+  - label: Dòng thời gian
+    name: dateline
+    widget: string
+    required: false
+  - label: Nội dung gốc
+    name: body
+    widget: markdown
+- name: tich-truyen
+  label: Tích Truyện Phật Giáo
+  folder: _articles/phap-hoc/tich-truyen
+  create: true
+  slug: '{{slug}}'
+  fields:
+  - label: Tiêu đề
+    name: title
+    widget: string
+  - label: Chuyên mục
+    name: section
+    widget: hidden
+    default: phap-hoc/tich-truyen
+  - label: Năm
+    name: year
+    widget: number
+    value_type: int
+    required: false
+  - label: Chủ đề
+    name: topics
+    widget: list
+    required: false
+  - label: Trích đoạn
+    name: description
+    widget: text
+    required: false
+  - label: Ảnh bìa
+    name: cover
+    widget: image
+    required: false
+  - label: Mô tả ảnh bìa
+    name: cover_alt
+    widget: string
+    required: false
+  - label: Dòng thời gian
+    name: dateline
+    widget: string
+    required: false
+  - label: Nội dung gốc
+    name: body
+    widget: markdown
+- name: phap-hanh
+  label: Pháp Hành
+  folder: _articles/phap-hanh
+  create: true
+  slug: '{{slug}}'
+  fields:
+  - label: Tiêu đề
+    name: title
+    widget: string
+  - label: Chuyên mục
+    name: section
+    widget: hidden
+    default: phap-hanh
+  - label: Năm
+    name: year
+    widget: number
+    value_type: int
+    required: false
+  - label: Chủ đề
+    name: topics
+    widget: list
+    required: false
+  - label: Trích đoạn
+    name: description
+    widget: text
+    required: false
+  - label: Ảnh bìa
+    name: cover
+    widget: image
+    required: false
+  - label: Mô tả ảnh bìa
+    name: cover_alt
+    widget: string
+    required: false
+  - label: Dòng thời gian
+    name: dateline
+    widget: string
+    required: false
+  - label: Nội dung gốc
+    name: body
+    widget: markdown
+- name: phap-thoai
+  label: Pháp Thoại
+  folder: _articles/phap-thoai
+  create: true
+  slug: '{{slug}}'
+  fields:
+  - label: Tiêu đề
+    name: title
+    widget: string
+  - label: Chuyên mục
+    name: section
+    widget: hidden
+    default: phap-thoai
+  - label: Năm
+    name: year
+    widget: number
+    value_type: int
+    required: false
+  - label: Chủ đề
+    name: topics
+    widget: list
+    required: false
+  - label: Trích đoạn
+    name: description
+    widget: text
+    required: false
+  - label: Ảnh bìa
+    name: cover
+    widget: image
+    required: false
+  - label: Mô tả ảnh bìa
+    name: cover_alt
+    widget: string
+    required: false
+  - label: Dòng thời gian
+    name: dateline
+    widget: string
+    required: false
+  - label: Nội dung gốc
+    name: body
+    widget: markdown
+- name: hoi-dap
+  label: Hỏi Đáp
+  folder: _articles/hoi-dap
+  create: true
+  slug: '{{slug}}'
+  fields:
+  - label: Tiêu đề
+    name: title
+    widget: string
+  - label: Chuyên mục
+    name: section
+    widget: hidden
+    default: hoi-dap
+  - label: Năm
+    name: year
+    widget: number
+    value_type: int
+    required: false
+  - label: Chủ đề
+    name: topics
+    widget: list
+    required: false
+  - label: Trích đoạn
+    name: description
+    widget: text
+    required: false
+  - label: Ảnh bìa
+    name: cover
+    widget: image
+    required: false
+  - label: Mô tả ảnh bìa
+    name: cover_alt
+    widget: string
+    required: false
+  - label: Dòng thời gian
+    name: dateline
+    widget: string
+    required: false
+  - label: Nội dung gốc
+    name: body
+    widget: markdown
+- name: tin-tuc
+  label: Tin Tức & Khóa Thiền
+  folder: _articles/tin-tuc
+  create: true
+  slug: '{{slug}}'
+  fields:
+  - label: Tiêu đề
+    name: title
+    widget: string
+  - label: Chuyên mục
+    name: section
+    widget: hidden
+    default: tin-tuc
+  - label: Năm
+    name: year
+    widget: number
+    value_type: int
+    required: false
+  - label: Chủ đề
+    name: topics
+    widget: list
+    required: false
+  - label: Trích đoạn
+    name: description
+    widget: text
+    required: false
+  - label: Ảnh bìa
+    name: cover
+    widget: image
+    required: false
+  - label: Mô tả ảnh bìa
+    name: cover_alt
+    widget: string
+    required: false
+  - label: Dòng thời gian
+    name: dateline
+    widget: string
+    required: false
+  - label: Nội dung gốc
+    name: body
+    widget: markdown
+- name: tuyen-tap-tho
+  label: Tuyển Tập Thơ
+  folder: _articles/tuyen-tap-tho
+  create: true
+  slug: '{{slug}}'
+  fields:
+  - label: Tiêu đề
+    name: title
+    widget: string
+  - label: Chuyên mục
+    name: section
+    widget: hidden
+    default: tuyen-tap-tho
+  - label: Năm
+    name: year
+    widget: number
+    value_type: int
+    required: false
+  - label: Chủ đề
+    name: topics
+    widget: list
+    required: false
+  - label: Trích đoạn
+    name: description
+    widget: text
+    required: false
+  - label: Ảnh bìa
+    name: cover
+    widget: image
+    required: false
+  - label: Mô tả ảnh bìa
+    name: cover_alt
+    widget: string
+    required: false
+  - label: Dòng thời gian
+    name: dateline
+    widget: string
+    required: false
+  - label: Nội dung gốc
+    name: body
+    widget: markdown

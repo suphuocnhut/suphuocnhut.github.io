@@ -1,0 +1,23 @@
+---
+layout: library
+---
+<div class="crumb"><a href="/">Trang chủ</a> / {% if page.section contains 'phap-hoc/' %}<a href="/phap-hoc/">Pháp Học</a> / {% endif %}{{ page.title | escape }}</div>
+{% if page.skin == 'story' %}{% include lotus.html %}{% elsif page.symbol %}<div class="category-symbol" aria-hidden="true">{{ page.symbol }}</div>{% endif %}
+<h1>{{ page.title | escape }}</h1>
+<p class="intro">{{ page.intro | escape }}</p>
+{% if page.section == 'phap-hoc' %}{% include tiles.html %}<h2>Bài viết mới</h2>{% endif %}
+{% if page.total == 0 %}{{ page.empty }}{% else %}
+<form action="/tim-kiem/" class="controls"><input type="hidden" name="section" value="{{ page.section }}"><input name="q" type="search" aria-label="Tìm trong chuyên mục" placeholder="Tìm trong chuyên mục…"><button>Tìm kiếm</button></form>
+<div class="controls"><button data-mode="full" aria-pressed="true">Có trích đoạn</button><button data-mode="compact" aria-pressed="false">Chỉ tiêu đề</button></div>
+<p class="meta">{{ page.total }} bài viết</p>
+<div id="entries">
+{% for doc in page.entries %}{% assign section = site.data.sections[doc.section] %}
+<section class="entry">
+<div class="meta">{{ section.title | escape }}{% if doc.year %} · <a href="/tim-kiem/?section={{ page.section }}&amp;year={{ doc.year }}">{{ doc.year }}</a>{% endif %}{% for topic in doc.topics %} · <a href="/tim-kiem/?section={{ page.section }}&amp;topic={{ topic | url_encode }}">{{ topic | escape }}</a>{% endfor %}</div>
+<h2><a href="{{ doc.url }}">{{ doc.title | escape }}</a></h2>
+<div class="excerpt">{% if doc.cover %}<img class="book" src="{{ doc.cover | escape }}" alt="{{ doc.cover_alt | escape }}">{% endif %}<p>{{ doc.description | default: doc.excerpt | strip_html | truncatewords: 38 | escape }}</p><a href="{{ doc.url }}">Đọc tiếp →</a></div>
+</section>{% endfor %}
+</div>
+{% if page.pages > 1 %}<nav aria-label="Phân trang">{% if page.number > 1 %}<a rel="prev" href="/{{ page.section }}/{% if page.number > 2 %}trang/{{ page.number | minus: 1 }}/{% endif %}">← Trang trước</a>{% endif %} Trang {{ page.number }} / {{ page.pages }} {% if page.number < page.pages %}<a rel="next" href="/{{ page.section }}/trang/{{ page.number | plus: 1 }}/">Trang sau →</a>{% endif %}</nav>{% endif %}
+{% endif %}
+{% if page.skin == 'story' %}{% include lotus.html %}{% endif %}

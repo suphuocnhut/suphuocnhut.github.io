@@ -1,0 +1,44 @@
+{
+  "phap-hoc": {
+    "title": "Pháp Học",
+    "intro": "Sư Phước Nhựt · Venerable Dr. Paññādīpa"
+  },
+  "phap-hoc/bai-giang-phap": {
+    "title": "Bài Giảng Pháp",
+    "intro": "Thư viện bài giảng từ năm 2025"
+  },
+  "phap-hoc/tich-truyen": {
+    "title": "Tích Truyện Phật Giáo",
+    "intro": "Những câu chuyện từ thời Đức Phật"
+  },
+  "phap-hanh": {
+    "title": "Pháp Hành",
+    "intro": "Những hướng dẫn thực hành tu tập",
+    "symbol": "◎",
+    "empty": "<section class=\"empty-state\"><h2>Thư viện đang được bổ sung</h2><p>Chuyên mục hiện chưa có bài viết được đăng.</p><a href=\"/phap-hoc/\">Khám phá Pháp Học →</a></section>"
+  },
+  "phap-thoai": {
+    "title": "Pháp Thoại",
+    "intro": "Các bài pháp thoại của Sư",
+    "symbol": "♫",
+    "empty": "<section class=\"empty-state\"><h2>Thư viện đang được bổ sung</h2><p>Chuyên mục hiện chưa có bài viết được đăng.</p><p><a href=\"https://www.youtube.com/channel/UC4-yUAYkwXDPDgASU4qm1oA\" target=\"_blank\" rel=\"noopener noreferrer\">Kênh YouTube của Sư Phước Nhựt ↗</a></p><a href=\"/phap-hoc/\">Khám phá Pháp Học →</a></section>"
+  },
+  "hoi-dap": {
+    "title": "Hỏi Đáp",
+    "intro": "Giải đáp những câu hỏi của hành giả",
+    "symbol": "?",
+    "empty": "<section class=\"empty-state\"><h2>Thư viện đang được bổ sung</h2><p>Chuyên mục hiện chưa có bài viết được đăng.</p><a href=\"/phap-hoc/\">Khám phá Pháp Học →</a></section>"
+  },
+  "tin-tuc": {
+    "title": "Tin Tức & Khóa Thiền",
+    "intro": "Thông tin Phật sự, lịch khóa thiền và đăng ký",
+    "symbol": "✧",
+    "empty": "<section class=\"empty-state\"><h2>Khóa thiền</h2><p>Chưa có lịch khóa thiền được đăng trong chuyên mục này.</p></section>"
+  },
+  "tuyen-tap-tho": {
+    "title": "Tuyển Tập Thơ",
+    "intro": "Những bài thơ của Sư",
+    "symbol": "❧",
+    "empty": "<section class=\"empty-state\"><h2>Thư viện đang được bổ sung</h2><p>Chuyên mục hiện chưa có bài viết được đăng.</p><a href=\"/phap-hoc/\">Khám phá Pháp Học →</a></section>"
+  }
+}

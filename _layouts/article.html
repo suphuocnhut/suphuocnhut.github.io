@@ -1,0 +1,14 @@
+---
+layout: library
+---
+{% assign section = site.data.sections[page.section] %}
+<div class="crumb"><a href="/">Trang chủ</a> / {% if page.section contains 'phap-hoc/' %}<a href="/phap-hoc/">Pháp Học</a> / {% endif %}<a href="/{{ page.section }}/">{{ section.title | escape }}</a></div>
+<article>
+{% if page.skin == 'story' %}{% include lotus.html %}{% endif %}
+<h1>{{ page.title | escape }}</h1>
+{% if page.dateline %}<p class="intro">{{ page.dateline | escape }}</p>{% elsif page.year %}<p class="intro">{% if page.section == 'phap-hoc/bai-giang-phap' %}Năm giảng{% else %}Năm{% endif %}: {{ page.year }}</p>{% endif %}
+<div class="reader" aria-label="Cỡ chữ"><button data-size="-2" aria-label="Giảm cỡ chữ">A−</button><button data-size="0" aria-label="Cỡ chữ mặc định">A</button><button data-size="2" aria-label="Tăng cỡ chữ">A+</button></div>
+{% if page.cover %}<img class="book" src="{{ page.cover | escape }}" alt="{{ page.cover_alt | escape }}">{% endif %}
+<div class="prose">{{ content }}</div>
+<a href="/{{ page.section }}/">← {{ section.title | escape }}</a>
+</article>

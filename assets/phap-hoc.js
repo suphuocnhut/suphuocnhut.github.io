@@ -1,1 +1,16 @@
-(()=>{const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/gi,'d').toLowerCase();const list=document.querySelector('#entries'),q=document.querySelector('#filter'),y=document.querySelector('#year');function filter(){if(!list)return;let n=0;list.querySelectorAll('.entry').forEach(e=>{e.hidden=!(norm(q?.value||'').split(/\s+/).every(t=>norm(e.dataset.search).includes(t))&&(!y?.value||e.dataset.year===y.value));if(!e.hidden)n++});document.querySelector('#count').textContent=n+' bài viết'}q?.addEventListener('input',filter);y?.addEventListener('change',filter);filter();document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{list.classList.toggle('compact',b.dataset.mode==='compact');document.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}));let size=22;document.querySelectorAll('[data-size]').forEach(b=>b.addEventListener('click',()=>{const d=Number(b.dataset.size);size=d?Math.max(16,Math.min(32,size+d)):22;document.querySelector('.prose').style.fontSize=size+'px'}))})();
+const entries = document.querySelector('#entries');
+const modes = document.querySelectorAll('[data-mode]');
+for (const button of modes) {
+  button.addEventListener('click', () => {
+    entries.classList.toggle('compact', button.dataset.mode === 'compact');
+    for (const other of modes) other.setAttribute('aria-pressed', String(other === button));
+  });
+}
+let size = 22;
+for (const button of document.querySelectorAll('[data-size]')) {
+  button.addEventListener('click', () => {
+    const delta = Number(button.dataset.size);
+    size = delta ? Math.max(16, Math.min(32, size + delta)) : 22;
+    document.querySelector('.prose').style.fontSize = size + 'px';
+  });
+}

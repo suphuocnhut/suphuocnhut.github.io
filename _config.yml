@@ -1,0 +1,13 @@
+title: Sư Phước Nhựt
+markdown: kramdown
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+  typographic_symbols: {hellip: "…"}
+collections:
+  articles:
+    output: true
+    permalink: /:path/
+defaults:
+  - scope: {type: articles}
+    values: {layout: article}
+exclude: [Gemfile, Gemfile.lock, vendor, README.md, README-phase-2.md, README-phase-3.md, cms, script]
