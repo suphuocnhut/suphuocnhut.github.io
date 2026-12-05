@@ -2,6 +2,14 @@ backend:
   name: github
   repo: suphuocnhut/suphuocnhut.github.io
   branch: phase-2-phap-hoc
+  auth_scope: public_repo
+locale: vi
+publish_mode: editorial_workflow
+display_url: https://suphuocnhut.github.io
+site_url: https://suphuocnhut.github.io
+slug:
+  encoding: ascii
+  clean_accents: true
 media_folder: assets/uploads
 public_folder: /assets/uploads
 collections:
@@ -9,6 +17,7 @@ collections:
   label: Bài Giảng Pháp
   folder: _articles/phap-hoc/bai-giang-phap
   create: true
+  delete: false
   slug: '{{slug}}'
   fields:
   - label: Tiêu đề
@@ -46,10 +55,13 @@ collections:
   - label: Nội dung gốc
     name: body
     widget: markdown
+    modes: [raw, rich_text]
+    hint: "Đối chiếu với bản gốc trước khi gửi duyệt. Với bài cũ có kệ hoặc danh sách đánh số, giữ nguyên các dòng định dạng."
 - name: tich-truyen
   label: Tích Truyện Phật Giáo
   folder: _articles/phap-hoc/tich-truyen
   create: true
+  delete: false
   slug: '{{slug}}'
   fields:
   - label: Tiêu đề
@@ -87,10 +99,13 @@ collections:
   - label: Nội dung gốc
     name: body
     widget: markdown
+    modes: [raw, rich_text]
+    hint: "Đối chiếu với bản gốc trước khi gửi duyệt. Với bài cũ có kệ hoặc danh sách đánh số, giữ nguyên các dòng định dạng."
 - name: phap-hanh
   label: Pháp Hành
   folder: _articles/phap-hanh
   create: true
+  delete: false
   slug: '{{slug}}'
   fields:
   - label: Tiêu đề
@@ -128,10 +143,13 @@ collections:
   - label: Nội dung gốc
     name: body
     widget: markdown
+    modes: [raw, rich_text]
+    hint: "Đối chiếu với bản gốc trước khi gửi duyệt. Với bài cũ có kệ hoặc danh sách đánh số, giữ nguyên các dòng định dạng."
 - name: phap-thoai
   label: Pháp Thoại
   folder: _articles/phap-thoai
   create: true
+  delete: false
   slug: '{{slug}}'
   fields:
   - label: Tiêu đề
@@ -169,10 +187,13 @@ collections:
   - label: Nội dung gốc
     name: body
     widget: markdown
+    modes: [raw, rich_text]
+    hint: "Đối chiếu với bản gốc trước khi gửi duyệt. Với bài cũ có kệ hoặc danh sách đánh số, giữ nguyên các dòng định dạng."
 - name: hoi-dap
   label: Hỏi Đáp
   folder: _articles/hoi-dap
   create: true
+  delete: false
   slug: '{{slug}}'
   fields:
   - label: Tiêu đề
@@ -210,10 +231,13 @@ collections:
   - label: Nội dung gốc
     name: body
     widget: markdown
+    modes: [raw, rich_text]
+    hint: "Đối chiếu với bản gốc trước khi gửi duyệt. Với bài cũ có kệ hoặc danh sách đánh số, giữ nguyên các dòng định dạng."
 - name: tin-tuc
   label: Tin Tức & Khóa Thiền
   folder: _articles/tin-tuc
   create: true
+  delete: false
   slug: '{{slug}}'
   fields:
   - label: Tiêu đề
@@ -251,10 +275,13 @@ collections:
   - label: Nội dung gốc
     name: body
     widget: markdown
+    modes: [raw, rich_text]
+    hint: "Đối chiếu với bản gốc trước khi gửi duyệt. Với bài cũ có kệ hoặc danh sách đánh số, giữ nguyên các dòng định dạng."
 - name: tuyen-tap-tho
   label: Tuyển Tập Thơ
   folder: _articles/tuyen-tap-tho
   create: true
+  delete: false
   slug: '{{slug}}'
   fields:
   - label: Tiêu đề
@@ -292,3 +319,5 @@ collections:
   - label: Nội dung gốc
     name: body
     widget: markdown
+    modes: [raw, rich_text]
+    hint: "Đối chiếu với bản gốc trước khi gửi duyệt. Với bài cũ có kệ hoặc danh sách đánh số, giữ nguyên các dòng định dạng."

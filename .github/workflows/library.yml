@@ -2,6 +2,8 @@ name: Build development library
 on:
   push:
     branches: [phase-2-phap-hoc]
+  pull_request:
+    branches: [phase-2-phap-hoc]
   workflow_dispatch:
 permissions:
   contents: read

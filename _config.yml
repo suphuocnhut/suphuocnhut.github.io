@@ -10,4 +10,4 @@ collections:
 defaults:
   - scope: {type: articles}
     values: {layout: article}
-exclude: [Gemfile, Gemfile.lock, vendor, README.md, README-phase-2.md, README-phase-3.md, cms, script]
+exclude: [Gemfile, Gemfile.lock, vendor, README.md, README-phase-2.md, README-phase-3.md, README-phase-4.md, script]

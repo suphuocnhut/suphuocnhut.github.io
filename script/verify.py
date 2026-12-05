@@ -20,3 +20,8 @@ assert seen == sources, seen ^ sources
 for section in sections:
     assert (build / section / "index.html").is_file(), section
 print(f"Verified {len(seen)} articles and {len(sections)} catalogs")
+
+admin = build / "admin"
+for filename in ("index.html", "config.yml", "start.js"):
+    assert (admin / filename).read_bytes() == (Path("admin") / filename).read_bytes(), filename
+print("Verified CMS entry point and configuration in build output")

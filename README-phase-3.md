@@ -22,6 +22,6 @@ Dữ liệu tìm kiếm toàn văn được sinh khi build, chia tối đa 64 b�
 
 ## Biên tập và xem thử
 
-`cms/config.yml` chứa cấu hình Decap cho bảy thư mục bài, nhắm tới nhánh phát triển. Giai đoạn 4 sẽ thiết lập đăng nhập GitHub/OAuth, quyền biên tập, giao diện quản trị và duyệt bài.
+`admin/config.yml` chứa cấu hình Decap cho bảy thư mục bài, nhắm tới nhánh phát triển. Giai đoạn 4 sẽ thiết lập đăng nhập GitHub/OAuth, quyền biên tập, giao diện quản trị và duyệt bài.
 
 Sau mỗi bản build, chạy `python3 script/preview.py` để cập nhật bản xem thử tĩnh trong `_review/` trên nhánh phát triển. Các liên kết của bản này trỏ tới tệp HTML cụ thể để có thể xem qua máy chủ tệp tĩnh. Bản xem thử không tham gia bản build xuất bản.
